@@ -1,0 +1,1 @@
+print("Versão inicial do projeto")
